@@ -36,9 +36,12 @@ KEY FINDINGS
 * Furniture had the highest average discount at 17.39%.
 
 DATASET INFORMATION:
-The dataset was obtained from Kaggle under the listing Superstore Sales and Profit Cleaned Data, uploaded by Jesca and derived from the Sample Superstore dataset.
+The dataset used in this project is Superstore Sales and Profit Cleaned Data, uploaded by Jesca on Kaggle. It is derived from the Sample Superstore dataset.
 
-The original dataset source and its licence/redistribution conditions will be acknowledged and checked before any redistribution of the raw data.
+**Dataset Source:** [Superstore Sales and Profit Cleaned Data – Jesca](https://www.kaggle.com/datasets/jescamalugu/superstore-sales-profit-cleaneddata-byjesca)
+
+Licence: CC0: Public Domain (as stated on the Kaggle dataset page).
+
 
 PROJECT FILES
 
