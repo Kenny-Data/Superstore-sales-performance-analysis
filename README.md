@@ -47,3 +47,19 @@ This repository contains the Excel dashboard screenshots and will include the co
 CONCLUSION
 
 This project provided me an opportunity to apply my Excel data analysis skills to a retail sales dataset and present the findings through an interactive-style dashboard.
+
+## Dashboard Screenshots
+
+### 1. Sales Performance
+![Sales Performance](01-Sales_Performance.png.png)
+
+### 2. Profitability Analysis
+![Profitability Analysis 1](02a-Profitability_Analysis.png.png)
+
+![Profitability Analysis 2](02b-Profitability_Analysis.png.png)
+
+### 3. Geographical Analysis
+![Geographical Analysis](03-Geographical_Analysis.png.png)
+
+### 4. Orders and Discounts
+![Orders and Discounts](04-Orders_and_Discounts.png.png)
